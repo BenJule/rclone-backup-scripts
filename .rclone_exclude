@@ -1,0 +1,14 @@
+.cache/
+.local/share/Trash/
+.thumbnails/
+*.tmp
+*.temp
+.git/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+.ssh/
+.gnupg/
